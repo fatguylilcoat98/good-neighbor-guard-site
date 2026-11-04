@@ -73,7 +73,15 @@
 <main id="main">
 <!-- HACKATHON JUDGES BANNER (scoped: #lylo-judges) -->
 <style>
-#lylo-judges{padding:84px 16px 8px}
+#gng-welcome{padding:84px 16px 0;text-align:center;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#gng-welcome .gw{max-width:1040px;margin:0 auto;padding:22px 20px;background:#0f1a33;border-radius:18px}
+#gng-welcome h1{margin:0;font-size:clamp(1.8rem,6vw,3rem);line-height:1.1;color:#e8eefc}
+#gng-welcome h1 span{color:#ffcc33}
+#gng-welcome p{margin:8px auto 0;max-width:640px;color:#9fb0d0}
+#lylo-judges{padding:20px 16px 8px}
+#lylo-judges .lj-yt{position:relative;width:100%;max-width:860px;aspect-ratio:16/9;margin:12px 0;border-radius:10px;overflow:hidden;background:#000}
+#lylo-judges .lj-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#lylo-judges a.lj-link{color:#ffcc33}
 #lylo-judges .lj-box{max-width:1040px;margin:0 auto;padding:24px 20px;background:linear-gradient(135deg,#1a2a4f,#0f1a33);border:2px solid #ffcc33;border-radius:18px;color:#e8eefc;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 #lylo-judges .lj-tag{display:inline-block;background:#ffcc33;color:#111;font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 #lylo-judges h2{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.15;margin:12px 0 8px;color:#e8eefc}
@@ -88,17 +96,20 @@
 #lylo-judges .lj-note{font-size:.85rem;margin-top:10px}
 @media(max-width:560px){#lylo-judges .lj-btn{width:100%}}
 </style>
+<section id="gng-welcome" aria-label="Welcome"><div class="gw"><h1>Welcome to <span>The Good Neighbor Guard</span></h1><p>AI tools built to help real people, and to show their proof.</p></div></section>
 <section id="lylo-judges" aria-labelledby="lylo-judges-h"><div class="lj-box">
 <span class="lj-tag">Hackathon judges</span>
 <h2 id="lylo-judges-h">Try LYLO Mechanic, built with Meta Muse Spark</h2>
 <p>LYLO Mechanic helps you work out what's wrong with your car. It works with or without an OBD adapter: describe the problem, snap the dash, or type a trouble code.</p>
-<video controls playsinline preload="metadata" src="https://zion.thegoodneighborguard.com/lylo-demo-720p.mp4">Your browser can't play this video.</video>
+<div class="lj-yt"><iframe src="https://www.youtube-nocookie.com/embed/4lrNDRI9mP0" title="LYLO Mechanic hackathon demo video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p class="lj-note"><a class="lj-link" href="https://youtu.be/4lrNDRI9mP0">Watch the demo on YouTube</a></p>
 <div class="lj-btns">
 <a class="lj-btn lj-pri" href="https://zion.thegoodneighborguard.com/lylo-077-42c032b.apk">Download the Android app (v0.7.7)</a>
 <a class="lj-btn" href="https://lylo-api.thegoodneighborguard.com/try">Try the web demo (no install)</a>
 <a class="lj-btn" href="https://github.com/fatguylilcoat98/lylo-mechanic-hackathon">View on GitHub</a></div>
 <p class="lj-note">Installing on Android: open the downloaded file, and if your phone asks, allow installing apps from your browser. No phone handy? The web demo runs right in your browser.</p>
 <ul>
+<li><b>Scanner:</b> works with OBDLink Bluetooth adapters, which plug into the port under the dashboard near the steering wheel. <a class="lj-link" href="https://www.obdlink.com/products/obdlink-mxp/">See what an OBDLink adapter looks like</a>. No adapter? Photos and a description still work.</li>
 <li><b>Safety:</b> Fixed safety rules set the floor. The AI can only make the answer more cautious, never less.</li>
 <li><b>Crash Guard (opt-in):</b> if you don't answer "Are you okay?", it emails your contacts through the LYLO server when that service is switched on, and for contacts with a phone number it opens your texting app pre-filled so you can tap Send. Not an emergency service.</li>
 </ul>
