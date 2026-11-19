@@ -1,6 +1,6 @@
 /* The Good Neighbor Guard — service worker.
    App-shell caching so the site loads offline and is installable. */
-const CACHE = 'gng-v2';
+const CACHE = 'gng-v3';
 const SHELL = [
   './',
   './index.html',
@@ -11,6 +11,8 @@ const SHELL = [
   './about.html',
   './contact.html',
   './assets/site.css',
+  './assets/home.css',
+  './assets/home.js',
   './assets/config.js',
   './assets/site.js',
   './manifest.webmanifest',

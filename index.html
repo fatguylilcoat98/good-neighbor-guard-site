@@ -6,7 +6,7 @@
   <title>The Good Neighbor Guard — Practical AI for Real Life</title>
   <meta name="description" content="Home of Splendor and Garden &amp; Grace — practical AI built around people, trust, and real life. Independent development by Chris Hughes, Sacramento CA."/>
   <meta name="author" content="Chris Hughes"/>
-  <meta name="theme-color" content="#080c14"/>
+  <meta name="theme-color" content="#04070f"/>
   <link rel="canonical" href="https://thegoodneighborguard.com/"/>
 
   <meta property="og:type" content="website"/>
@@ -28,6 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/site.css"/>
+  <link rel="stylesheet" href="assets/home.css"/>
 
   <script type="application/ld+json">
   {
@@ -40,31 +41,52 @@
   }
   </script>
 </head>
-<body class="home-splendor">
+<body class="hm home-splendor">
 <a class="skip-link" href="#main">Skip to content</a>
+<div class="hm-bg" aria-hidden="true"></div>
 
-<nav class="navbar navbar-flush">
-  <div class="nav-left">
-    <img src="gnglogo.jpg" alt="The Good Neighbor Guard logo" class="nav-logo" width="36" height="36"/>
-    <a class="nav-brand" href="index.html">The Good Neighbor Guard</a>
-  </div>
-  <div class="nav-right">
-    <a class="nav-link" href="#meet">Splendor</a>
-    <a class="nav-link" href="#garden-grace">Garden &amp; Grace</a>
-    <a class="nav-link" href="#projects">Projects</a>
-    <a class="nav-link" href="about.html">About</a>
-    <a class="nav-cta" href="https://splendor.thegoodneighborguard.com/member.html">Request access</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
+<div class="hm-shell"><div class="hm-frame">
+
+<header class="hm-nav">
+  <a class="hm-brand" href="index.html" aria-label="The Good Neighbor Guard — home">
+    <img src="gnglogo.jpg" alt="" width="60" height="60"/>
+    <span>The Good<br/>Neighbor Guard</span>
+  </a>
+  <nav class="hm-links" aria-label="Main">
+    <a class="hm-link" href="index.html" aria-current="page">Home</a>
+    <a class="hm-link" href="#meet">Meet Splendor</a>
+    <a class="hm-link" href="https://pathback.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">PathBack</a>
+    <a class="hm-link" href="https://names.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Slogonames</a>
+    <div class="hm-dd" id="hmDd">
+      <button class="hm-link" type="button" aria-haspopup="true" aria-expanded="false" id="hmDdBtn">All Projects ▾</button>
+      <div class="hm-dd-menu" role="menu">
+        <a role="menuitem" href="claspion.html">CLASPION</a>
+        <a role="menuitem" href="veracore.html">VeraCore</a>
+        <a role="menuitem" href="https://aubs.thegoodneighborguard.com/" target="_blank" rel="noopener noreferrer">AUBS</a>
+        <a role="menuitem" href="https://mylylo.pro" target="_blank" rel="noopener noreferrer">LYLO</a>
+        <a role="menuitem" href="https://roztord.thegoodneighborguard.com/" target="_blank" rel="noopener noreferrer">ROZTORD</a>
+        <a role="menuitem" href="https://garden.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Garden &amp; Grace</a>
+        <hr/>
+        <a role="menuitem" href="projects.html">See all projects</a>
+      </div>
+    </div>
+    <a class="hm-link" href="about.html">About</a>
+  </nav>
+  <button class="nav-toggle hm-burger" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer"><span></span><span></span><span></span></button>
+</header>
 <div class="nav-scrim" id="navScrim"></div>
 <aside class="nav-drawer" id="navDrawer" aria-label="Mobile navigation">
   <a href="index.html" aria-current="page">Home</a>
-  <a href="#meet">Splendor</a>
-  <a href="#garden-grace">Garden &amp; Grace</a>
-  <a href="#projects">Projects</a>
+  <a href="#meet">Meet Splendor</a>
+  <a href="https://pathback.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">PathBack</a>
+  <a href="https://names.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Slogonames</a>
+  <a href="projects.html">All Projects</a>
+  <a href="claspion.html">&nbsp;&nbsp;CLASPION</a>
+  <a href="veracore.html">&nbsp;&nbsp;VeraCore</a>
+  <a href="https://aubs.thegoodneighborguard.com/" target="_blank" rel="noopener noreferrer">&nbsp;&nbsp;AUBS</a>
+  <a href="https://mylylo.pro" target="_blank" rel="noopener noreferrer">&nbsp;&nbsp;LYLO</a>
+  <a href="https://roztord.thegoodneighborguard.com/" target="_blank" rel="noopener noreferrer">&nbsp;&nbsp;ROZTORD</a>
+  <a href="https://garden.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">&nbsp;&nbsp;Garden &amp; Grace</a>
   <a href="about.html">About</a>
   <a href="contact.html">Contact</a>
   <a class="nav-drawer-cta" href="https://splendor.thegoodneighborguard.com/member.html">Request access</a>
@@ -72,195 +94,76 @@
 
 <main id="main">
 
-<!-- HERO -->
-<section class="sp-hero" id="top">
-  <div class="sp-hero-glow" aria-hidden="true"></div>
-  <div class="wrap sp-hero-grid">
-    <div class="sp-hero-copy">
-      <div class="hero-badge"><span class="hero-dot"></span> The Good Neighbor Guard</div>
-      <h1 class="sp-h1">Meet <span class="grad">Splendor</span></h1>
-      <p class="sp-tagline">The AI that remembers you and tells the truth.</p>
-      <p class="sp-sub">Truth · Safety · We Got Your Back</p>
-      <p class="sp-lead">A personalized AI with private memory, honest answers, and real voice conversation — built so you can talk naturally without operating a memory system for her.</p>
-      <div class="hero-btns sp-hero-btns">
-        <a class="btn btn-primary" href="https://splendor.thegoodneighborguard.com/member.html">Request access</a>
-        <a class="btn btn-ghost" href="#meet">Try her gestures</a>
-      </div>
+<section class="hm-hero" id="meet">
+  <div class="hm-copy">
+    <h1 class="hm-h1">Meet <span class="grad">Splendor</span></h1>
+    <p class="hm-tag">The AI that remembers you and tells the truth.</p>
+    <p class="hm-pillars">Truth &nbsp;·&nbsp; Safety &nbsp;·&nbsp; We Got Your Back</p>
+    <div class="hm-cta">
+      <a class="hm-btn hm-btn-orange" href="https://splendor.thegoodneighborguard.com/member.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>Request Access <svg style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="hm-btn hm-btn-blue" href="#splendorStage" id="tryGestures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z"/></svg>Try Her Gestures</a>
     </div>
-    <div class="sp-hero-visual">
-      <img src="assets/splendor/hero.jpg" alt="Splendor" class="sp-hero-img" width="1280" height="720" fetchpriority="high"/>
+  </div>
+
+  <div class="hm-stage" id="splendorStage">
+    <div class="hm-screen">
+      <video id="splendorVideo" playsinline muted preload="metadata" poster="assets/splendor/hero.jpg" aria-label="Splendor avatar"></video>
+      <div class="hm-caption"><span id="splendorGestureLabel">Idle</span></div>
+    </div>
+    <div class="hm-gest" role="group" aria-label="Avatar gestures">
+      <button type="button" class="hm-g" data-gesture="wave"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M7 11V6a1.5 1.5 0 013 0v4m0-5a1.5 1.5 0 013 0v5m0-4a1.5 1.5 0 013 0v7a6 6 0 01-6 6h-1a6 6 0 01-5-3l-2-3a1.5 1.5 0 012.4-1.8L7 14"/></svg>Wave</button>
+      <button type="button" class="hm-g" data-gesture="dance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>Dance</button>
+      <button type="button" class="hm-g" data-gesture="shrug"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="5" r="2.2"/><path d="M12 8v6m0 0l-3 6m3-6l3 6M5 10l4-1m10 1l-4-1"/></svg>Shrug</button>
+      <button type="button" class="hm-g" data-gesture="laugh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"/><path d="M8 14c1 2.5 7 2.5 8 0M9 9.5h.01M15 9.5h.01"/></svg>Laugh</button>
+      <button type="button" class="hm-g" data-gesture="think"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg>Think</button>
     </div>
   </div>
 </section>
 
-<!-- INTERACTIVE AVATAR (local clips only) -->
-<section class="section" id="meet">
-  <div class="wrap center">
-    <span class="eyebrow">Say hello</span>
-    <h2 class="h2">Tap a gesture. She moves.</h2>
-    <p class="lead">No chat and no microphone here — just her avatar clips. Tap a button to see her dance, wave, shrug, and more.</p>
-
-    <div class="sp-stage" id="splendorStage">
-      <div class="sp-stage-frame">
-        <video id="splendorVideo" class="sp-video" playsinline muted preload="metadata" poster="assets/splendor/hero.jpg" aria-label="Splendor avatar"></video>
-        <div class="sp-stage-caption"><span id="splendorGestureLabel">Idle</span></div>
-      </div>
-      <div class="sp-gestures" role="group" aria-label="Avatar gestures">
-        <button type="button" class="sp-gbtn" data-gesture="wave">Wave</button>
-        <button type="button" class="sp-gbtn" data-gesture="dance">Dance</button>
-        <button type="button" class="sp-gbtn" data-gesture="shrug">Shrug</button>
-        <button type="button" class="sp-gbtn" data-gesture="shakehead">Shake head</button>
-        <button type="button" class="sp-gbtn" data-gesture="crossarms">Cross arms</button>
-        <button type="button" class="sp-gbtn" data-gesture="heart">Heart</button>
-        <button type="button" class="sp-gbtn" data-gesture="laugh">Laugh</button>
-        <button type="button" class="sp-gbtn" data-gesture="think">Think</button>
-      </div>
-      <p class="faint sp-note">Clips play on your device only. Nothing is sent to Splendor from this page.</p>
+<section class="hm-feat" aria-label="Featured">
+  <article class="hm-card hm-card-names">
+    <span class="swirl" aria-hidden="true"></span>
+    <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="1.5"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg></span>
+    <div class="body">
+      <h2>Slogonames</h2>
+      <p>Names, logos &amp; taglines for your brand.</p>
+      <p style="margin-top:14px"><a class="hm-pill hm-pill-orange" href="https://names.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Create Your Brand <svg style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </div>
-  </div>
+  </article>
+  <article class="hm-card hm-card-path">
+    <svg class="road" viewBox="0 0 300 220" aria-hidden="true" preserveAspectRatio="xMaxYMax meet"><path d="M20 220C80 170 40 140 120 110S250 90 300 40v180z" fill="#0d1a12" opacity=".85"/><path d="M40 220C100 165 60 140 135 112S250 92 300 52" fill="none" stroke="#f3c27a" stroke-width="10" stroke-linecap="round" opacity=".9"/></svg>
+    <div class="body">
+      <h2>PathBack</h2>
+      <p>When someone knocks you off course, get back on your path.</p>
+      <p style="margin-top:14px"><a class="hm-pill hm-pill-blue" href="https://pathback.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Explore PathBack <svg style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    </div>
+  </article>
 </section>
 
-<!-- FEATURES -->
-<section class="section section-alt" id="features">
-  <div class="wrap center">
-    <span class="eyebrow">Why Splendor</span>
-    <h2 class="h2">Built to remember. Built to tell the truth.</h2>
-    <div class="grid grid-3 mt-44 text-left">
-      <div class="card">
-        <div class="card-title">Memory that's yours</div>
-        <p class="card-desc">Your conversations stay private to your account. She remembers what matters so you can pick up where you left off — without sharing that with anyone else.</p>
-      </div>
-      <div class="card">
-        <div class="card-title">Honest when she doesn't know</div>
-        <p class="card-desc">She says when she couldn't find something instead of inventing an answer. Truth over sounding sure.</p>
-      </div>
-      <div class="card">
-        <div class="card-title">Real voice conversation</div>
-        <p class="card-desc">Talk with her out loud. Lip-sync, gestures, and a conversation that feels natural — not a form you have to fill out.</p>
-      </div>
-    </div>
-    <div class="mt-32">
-      <a class="btn btn-teal" href="https://splendor.thegoodneighborguard.com/member.html">Request access</a>
-    </div>
-  </div>
-</section>
-
-<!-- GARDEN & GRACE -->
-<section class="section section-alt" id="garden-grace">
-  <div class="wrap center">
-    <span class="eyebrow" style="color:#5a9a6a;">Now Available</span>
-    <h2 class="h2">Garden &amp; Grace</h2>
-    <p class="lead">AI for the outdoors, the kitchen, and the soul. Take a photo of any plant, bird, or catch and get an answer in seconds. Close every result with scripture, a folk saying, or a smile — your choice.</p>
-    <div class="grid grid-3 mt-44 text-left">
-      <div class="card">
-        <div class="card-title">🌿 Plants &amp; Birds</div>
-        <p class="card-desc">Point your camera and get an instant AI identification with care tips, facts, and what to watch for — no guessing.</p>
-      </div>
-      <div class="card">
-        <div class="card-title">🎣 Fishing &amp; Recipes</div>
-        <p class="card-desc">Identify your catch, ask what's biting, and get recipe suggestions — all from a single photo on your phone.</p>
-      </div>
-      <div class="card">
-        <div class="card-title">📖 Faith &amp; Wisdom</div>
-        <p class="card-desc">Every answer closes with KJV or modern English scripture, a folk saying, or a touch of humor. Toggle it on or off in settings.</p>
-      </div>
-    </div>
-    <div class="hero-btns" style="margin-top:36px;">
-      <a class="btn btn-primary" href="https://garden.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Try Garden &amp; Grace Free</a>
-      <a class="btn btn-ghost" href="projects.html#garden-grace">Learn More</a>
-    </div>
-    <p class="faint" style="margin-top:16px;font-size:13px;">Download it to your home screen — works as a full app. 5 free uses, then buy credits. No subscriptions, ever.</p>
-  </div>
-</section>
-
-<!-- OTHER PROJECTS -->
-<section class="section" id="projects">
-  <div class="wrap center">
-    <span class="eyebrow">Also from The Good Neighbor Guard</span>
-    <h2 class="h2">More projects</h2>
-    <p class="lead">The same mission — practical tech people can trust — across AI governance, private computing, and human-centered tools.</p>
-    <div class="grid grid-3 mt-44 text-left sp-projects">
-      <div class="card card-compact">
-        <div class="card-title">CLASPION</div>
-        <p class="card-desc">Execution governance for agentic AI — ALLOW / BLOCK before actions run.</p>
-        <a class="btn btn-ghost btn-sm" href="claspion.html">Overview</a>
-      </div>
-      <div class="card card-compact">
-        <div class="card-title">VeraCore</div>
-        <p class="card-desc">Evidence-focused reasoning that tests whether an answer is supportable.</p>
-        <a class="btn btn-ghost btn-sm" href="veracore.html">About</a>
-      </div>
-      <div class="card card-compact">
-        <div class="card-title">AUBS</div>
-        <p class="card-desc">Private AI on your device — offline, yours, honest by design.</p>
-        <a class="btn btn-ghost btn-sm" href="https://aubs.thegoodneighborguard.com/" target="_blank" rel="noopener noreferrer">Open</a>
-      </div>
-      <div class="card card-compact">
-        <div class="card-title">LYLO</div>
-        <p class="card-desc">Family memory and legacy — stories, recipes, traditions.</p>
-        <a class="btn btn-ghost btn-sm" href="https://mylylo.pro" target="_blank" rel="noopener noreferrer">Visit</a>
-      </div>
-      <div class="card card-compact">
-        <div class="card-title">PathBack</div>
-        <p class="card-desc">When someone knocks you off course, get back on your path.</p>
-        <a class="btn btn-ghost btn-sm" href="https://pathback.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Open</a>
-      </div>
-    </div>
-    <div class="mt-32"><a class="btn btn-ghost" href="projects.html">See all projects</a></div>
-  </div>
-</section>
-
-<!-- ABOUT + CONTACT (tight) -->
-<section class="section" id="about">
-  <div class="wrap center narrow">
-    <span class="eyebrow">About</span>
-    <h2 class="h2">Built by Chris Hughes</h2>
-    <p class="lead">Self-taught independent developer. Technology should give people more understanding, control, and confidence — not less.</p>
-    <div class="hero-btns" style="margin-top:24px;">
-      <a class="btn btn-ghost" href="about.html">About Chris</a>
-      <a class="btn btn-ghost" href="contact.html">Contact</a>
-    </div>
+<section aria-labelledby="projH">
+  <div class="hm-proj-h"><h2 id="projH">Our Projects</h2></div>
+  <div class="hm-proj">
+    <a class="hm-p" href="claspion.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>CLASPION</b><small>Execution governance for agentic AI</small></a>
+    <a class="hm-p" href="veracore.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5M3 17.5l9 5 9-5" opacity=".7"/></svg><b>VeraCore</b><small>Evidence-focused reasoning</small></a>
+    <a class="hm-p" href="https://aubs.thegoodneighborguard.com/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12" r="1.6"/><path d="M12 7.2v3.2M10.6 13l-4 3.6M13.4 13l4 3.6"/></svg><b>AUBS</b><small>Private AI on your device</small></a>
+    <a class="hm-p leaf" href="https://mylylo.pro" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15"/><path d="M5 19c3-5 6-8 10-10"/></svg><b>LYLO</b><small>Family memory and legacy</small></a>
+    <a class="hm-p" href="https://roztord.thegoodneighborguard.com/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M9 21h6"/></svg><b>ROZTORD</b><small>Live AI rap battles</small></a>
   </div>
 </section>
 
 </main>
+</div></div>
 
-<footer class="site-footer">
-  <div class="footer-cols">
-    <div class="footer-brandcol">
-      <div class="footer-row"><img src="gnglogo.jpg" alt="GNG" class="footer-logo" width="34" height="34"/><span class="footer-brand">The Good Neighbor Guard</span></div>
-      <div class="footer-tag">Truth · Safety · We Got Your Back</div>
-      <p class="footer-mission">Home of Splendor and Garden &amp; Grace. Practical AI built for real people. Independent development by Chris Hughes · Sacramento, CA.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Explore</h4>
-      <a href="#meet">Meet Splendor</a>
-      <a href="projects.html">Projects</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <div class="footer-col">
-      <h4>Products</h4>
-      <a href="https://splendor.thegoodneighborguard.com/member.html">Splendor</a>
-      <a href="https://garden.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Garden &amp; Grace</a>
-      <a href="claspion.html">CLASPION</a>
-      <a href="veracore.html">VeraCore</a>
-    </div>
-    <div class="footer-col">
-      <h4>Legal</h4>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="security.html">Security</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; <span data-year>2026</span> Chris Hughes / The Good Neighbor Guard</span>
-    <span>Built by Chris Hughes · Sacramento, CA</span>
-  </div>
+<footer class="hm-foot">
+  <span>&copy; <span data-year>2026</span> Chris Hughes / The Good Neighbor Guard · Sacramento, CA</span>
+  <a href="https://garden.thegoodneighborguard.com" target="_blank" rel="noopener noreferrer">Garden &amp; Grace</a>
+  <a href="about.html">About</a><a href="contact.html">Contact</a>
+  <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a>
 </footer>
 
 <script src="assets/config.js"></script>
 <script src="assets/site.js"></script>
 <script src="assets/splendor-player.js"></script>
+<script src="assets/home.js"></script>
 </body>
 </html>
