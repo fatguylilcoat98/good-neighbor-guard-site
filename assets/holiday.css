@@ -1,0 +1,56 @@
+/* Holiday Favorites section — loaded only by index.html. Classes prefixed xm-. */
+.xm{position:relative;overflow:hidden;padding:46px 28px 36px;color:#fff;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,60,60,.28),transparent 60%),
+    radial-gradient(ellipse at 0% 100%,rgba(20,150,70,.30),transparent 55%),
+    radial-gradient(ellipse at 100% 100%,rgba(190,25,45,.28),transparent 55%),
+    linear-gradient(180deg,#0e2a1a,#0a1a14 60%,#150a10);
+  border-bottom:2px solid rgba(255,215,120,.5);}
+.xm-snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.xm-inner{position:relative;z-index:2;max-width:1060px;margin:0 auto;text-align:center}
+
+/* string of Christmas lights */
+.xm-lights{position:absolute;left:0;right:0;top:0;height:30px;z-index:2;pointer-events:none;
+  display:flex;justify-content:space-around;overflow:hidden;
+  background:linear-gradient(#1b2a20,#1b2a20) 0 6px/100% 2px no-repeat;}
+.xm-lights i{display:block;width:12px;height:18px;margin-top:7px;border-radius:50% 50% 55% 55%;
+  background:var(--c);box-shadow:0 0 12px 4px var(--c);animation:xmTwinkle 1.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes xmTwinkle{0%,100%{opacity:1}50%{opacity:.35}}
+
+.xm-h{font-family:'Inter',sans-serif;font-weight:900;font-size:clamp(26px,4.6vw,48px);line-height:1.12;margin:18px 0 12px;
+  text-shadow:0 2px 0 #7a0f1c,0 0 28px rgba(255,80,80,.55);letter-spacing:-.01em;text-wrap:balance}
+.xm-msg{font-size:clamp(16px,2.1vw,21px);line-height:1.45;max-width:760px;margin:0 auto 28px;color:#fff3e0;font-weight:500}
+
+.xm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.xm-tile{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.04));
+  border:2px solid rgba(255,215,120,.55);border-radius:22px;padding:14px 14px 18px;
+  box-shadow:0 10px 40px rgba(0,0,0,.5),0 0 30px rgba(255,70,70,.18);backdrop-filter:blur(4px)}
+.xm-art{position:relative;display:block;width:100%;padding:0;border:0;border-radius:16px;overflow:hidden;cursor:pointer;background:#000;aspect-ratio:1/1;
+  transition:transform .2s,box-shadow .2s}
+.xm-art:hover,.xm-art:focus-visible{transform:scale(1.015);box-shadow:0 0 0 3px #ffd36e,0 0 30px rgba(255,211,110,.6)}
+.xm-art img{display:block;width:100%;height:100%;object-fit:cover}
+.xm-playbadge{position:absolute;right:12px;bottom:12px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(200,25,45,.92);color:#fff;border:2px solid #fff;box-shadow:0 0 18px rgba(0,0,0,.6)}
+.xm-playbadge svg{width:28px;height:28px;margin-left:3px}
+.xm-tile.is-playing .xm-playbadge svg{display:none}
+.xm-tile.is-playing .xm-playbadge::before{content:"";width:18px;height:20px;border-left:6px solid #fff;border-right:6px solid #fff}
+.xm-song{font-family:'Inter',sans-serif;font-weight:800;font-size:clamp(21px,2.6vw,28px);margin:14px 0 10px;color:#fff}
+.xm-tile audio{display:block;width:100%;height:46px;margin:0 0 14px}
+.xm-actions{display:flex;flex-wrap:wrap;gap:10px}
+.xm-dl,.xm-share{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:13px;font:inherit;font-weight:800;font-size:17px;text-decoration:none;cursor:pointer;transition:transform .15s}
+.xm-dl{flex:1 1 210px;padding:12px 18px;color:#fff;background:linear-gradient(180deg,#2fbf5f,#13803a);border:2px solid #8cf0ac;box-shadow:0 0 22px rgba(47,191,95,.5)}
+.xm-share{flex:0 1 130px;padding:12px 16px;color:#fff;background:linear-gradient(180deg,#e0334b,#a8132a);border:2px solid #ff9aa8}
+.xm-dl:hover,.xm-share:hover{transform:translateY(-2px)}
+.xm-dl:focus-visible,.xm-share:focus-visible{outline:3px solid #ffd36e;outline-offset:2px}
+.xm-toast{min-height:22px;margin:18px 0 0;color:#ffe9a8;font-weight:700}
+
+@media (max-width:760px){
+  .xm{padding:40px 14px 26px}
+  .xm-grid{grid-template-columns:1fr;gap:20px}
+  .xm-share{flex:1 1 100%}
+  .xm-lights i:nth-child(n+9){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .xm-lights i{animation:none}
+  .xm-art,.xm-dl,.xm-share{transition:none}
+}

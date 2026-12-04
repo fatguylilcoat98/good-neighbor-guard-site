@@ -1,6 +1,6 @@
 /* The Good Neighbor Guard — service worker.
    App-shell caching so the site loads offline and is installable. */
-const CACHE = 'gng-v3';
+const CACHE = 'gng-v4';
 const SHELL = [
   './',
   './index.html',
@@ -45,6 +45,9 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   // Only handle same-origin requests; let fonts/YouTube/etc. go to the network.
   if (url.origin !== self.location.origin) return;
+
+  // Audio downloads/streams use Range requests and are large: never cache or intercept them.
+  if (/\.mp3$/i.test(url.pathname)) return;
 
   // Navigations: network-first, fall back to cached page, then offline shell.
   if (req.mode === 'navigate') {

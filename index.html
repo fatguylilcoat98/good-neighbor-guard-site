@@ -24,11 +24,13 @@
   <link rel="manifest" href="manifest.webmanifest"/>
   <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
 
+  <link rel="preload" as="image" href="assets/xmas/frosty-480.webp" type="image/webp"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="assets/site.css"/>
   <link rel="stylesheet" href="assets/home.css"/>
+  <link rel="stylesheet" href="assets/holiday.css"/>
 
   <script type="application/ld+json">
   {
@@ -93,6 +95,43 @@
 </aside>
 
 <main id="main">
+
+<section class="xm" id="holiday" aria-labelledby="xmH">
+  <canvas class="xm-snow" aria-hidden="true"></canvas>
+  <div class="xm-lights" aria-hidden="true"></div>
+  <div class="xm-inner">
+    <h2 id="xmH" class="xm-h">🎄 Holiday Favorites — Free Christmas Music Downloads! 🎄</h2>
+    <p class="xm-msg">Spread some holiday cheer! Enjoy our original Christmas comedy songs, completely free. No signup, no payment, just holiday fun!</p>
+    <div class="xm-grid">
+    <article class="xm-tile" data-song="frosty">
+      <button type="button" class="xm-art" data-toggle aria-label="Play Frosty Won’t Snuggle">
+        <img src="assets/xmas/frosty-480.webp" srcset="assets/xmas/frosty-480.webp 480w, assets/xmas/frosty-800.webp 800w" sizes="(max-width:760px) 92vw, 520px" width="800" height="800" alt="Frosty Won’t Snuggle cover art: a bearded man in a Santa hat lunges for a startled snowman" fetchpriority="high" decoding="async"/>
+        <span class="xm-playbadge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+      </button>
+      <h3 class="xm-song">Frosty Won’t Snuggle</h3>
+      <audio controls preload="none" src="assets/xmas/Frosty-Wont-Snuggle.mp3">Your browser doesn’t support audio. Use the download button instead.</audio>
+      <div class="xm-actions">
+        <a class="xm-dl" href="assets/xmas/Frosty-Wont-Snuggle.mp3" download="Frosty-Wont-Snuggle.mp3" data-dl>⬇ Download Song — FREE</a>
+        <button type="button" class="xm-share" data-share data-url="https://thegoodneighborguard.com/holiday/frosty-wont-snuggle.html" data-title="Frosty Won't Snuggle — free Christmas comedy song">➜ Share</button>
+      </div>
+    </article>
+    <article class="xm-tile" data-song="rudolph">
+      <button type="button" class="xm-art" data-toggle aria-label="Play Rudolph Can’t Hide">
+        <img src="assets/xmas/rudolph-480.webp" srcset="assets/xmas/rudolph-480.webp 480w, assets/xmas/rudolph-800.webp 800w" sizes="(max-width:760px) 92vw, 520px" width="800" height="800" alt="Rudolph Can’t Hide cover art: Rudolph peeking out from behind a decorated Christmas tree" loading="lazy" decoding="async"/>
+        <span class="xm-playbadge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+      </button>
+      <h3 class="xm-song">Rudolph Can’t Hide</h3>
+      <audio controls preload="none" src="assets/xmas/Rudolph-Cant-Hide.mp3">Your browser doesn’t support audio. Use the download button instead.</audio>
+      <div class="xm-actions">
+        <a class="xm-dl" href="assets/xmas/Rudolph-Cant-Hide.mp3" download="Rudolph-Cant-Hide.mp3" data-dl>⬇ Download Song — FREE</a>
+        <button type="button" class="xm-share" data-share data-url="https://thegoodneighborguard.com/holiday/rudolph-cant-hide.html" data-title="Rudolph Can't Hide — free Christmas comedy song">➜ Share</button>
+      </div>
+    </article>
+    </div>
+    <p class="xm-toast" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
 
 <section class="hm-hero" id="meet">
   <div class="hm-copy">
@@ -165,5 +204,6 @@
 <script src="assets/site.js"></script>
 <script src="assets/splendor-player.js"></script>
 <script src="assets/home.js"></script>
+<script src="assets/holiday.js" defer></script>
 </body>
 </html>
