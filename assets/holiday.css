@@ -42,6 +42,10 @@
 .xm-share{flex:0 1 130px;padding:12px 16px;color:#fff;background:linear-gradient(180deg,#e0334b,#a8132a);border:2px solid #ff9aa8}
 .xm-dl:hover,.xm-share:hover{transform:translateY(-2px)}
 .xm-dl:focus-visible,.xm-share:focus-visible{outline:3px solid #ffd36e;outline-offset:2px}
+.xm-support{margin:26px 0 0;color:#fff3e0;font-size:16px}
+.xm-tip{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0 6px;padding:10px 18px;border-radius:999px;font-weight:800;color:#0b3d1c;background:#00d64f;border:2px solid #b6ffd0;text-decoration:none}
+.xm-tip:hover{filter:brightness(1.08)}
+.xm-tip:focus-visible{outline:3px solid #ffd36e;outline-offset:2px}
 .xm-toast{min-height:22px;margin:18px 0 0;color:#ffe9a8;font-weight:700}
 
 @media (max-width:760px){
